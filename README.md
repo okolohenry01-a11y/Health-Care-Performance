@@ -19,10 +19,10 @@ Diabetes treatment often requires continuous monitoring, medications, laboratory
 ## Recommendation
 Management should invest more in specialized diabetes care programs, patient education, and preventive healthcare initiatives.
 
-## SCREENSHOT OF PIVOT CHART 
+## SCREENSHOT OF PIVOT TABLE  
 ![Medical condition](Image/Screenshot%204.png)
 
-## SCREENSHOT OF PIVOT TABLE 
+## SCREENSHOT OF PIVOT CHART  
 ![Medical condition](Image/Screenshot%205.png)
 
 ## 2. Patients Within the 36–60 Age Group Had the Highest Admissions
@@ -32,7 +32,7 @@ Middle-aged adults appear to be the most active healthcare users, possibly due t
 ## Recommendation
 The hospital should strengthen healthcare programs targeted toward adults within this age bracket, including routine health screenings and wellness campaigns.
 
-## SCREENSHOT OF PIVOT CHART 
+## SCREENSHOT OF PIVOT TABLE 
 ![Admission type](Image/Screenshot%206.png)
 
 ## SCREENSHOT OF PIVOT CHART
